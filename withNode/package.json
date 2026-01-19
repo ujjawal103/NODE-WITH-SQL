@@ -1,0 +1,15 @@
+{
+  "name": "withnode",
+  "version": "1.0.0",
+  "description": "\"learning sql\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "\"ujjawal jaiswal\"",
+  "license": "ISC",
+  "dependencies": {
+    "@faker-js/faker": "^9.2.0",
+    "mysql2": "^3.11.4"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "withroutes",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "ujjawal jaiswal",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@faker-js/faker": "^9.2.0",
+    "ejs": "^3.1.10",
+    "express": "^4.21.1",
+    "faker": "^6.6.6",
+    "method-override": "^3.0.0",
+    "mysql2": "^3.11.4"
+  }
+}

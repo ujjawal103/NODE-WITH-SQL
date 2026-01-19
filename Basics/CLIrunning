@@ -1,0 +1,27 @@
+ cd "C:\Program Files\MySQL\MySQL Server 8.0\bin"
+
+ to run mysql in terminal 
+
+ then
+.\mysql.exe -u root -p 
+
+
+but, 
+ Actually now i have set the path in Environmental variable ---> system settins ----> path ------> add C:\Program Files\MySQL\MySQL Server 8.0\bin
+
+ so we can access it from any directory
+
+ by just
+ mysql -u root -p 
+
+
+
+
+
+
+
+
+
+
+by maam:-
+/usr/local/mysql/bin/mysql -u root -p
